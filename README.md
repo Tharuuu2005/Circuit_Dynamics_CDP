@@ -12,7 +12,7 @@
 
 Each PC drives one **ANTSDR E200** and the pair form a full-duplex **BPSK FDD** link (3300 MHz / 3375 MHz). Files and folders are sent over the air **encrypted**, **verified on arrival** with SHA-256, and **resume by themselves** after a link drop. Messages (text, photos, files) and a 4 in a Row game run alongside on the same link.
 
-[![SDR Link overview](media/infographic.png)](media/infographic.png)
+[![SDR Link overview](media/title.png)](media/title.png)
 
 **Project Media & Documentation:** [Field Demonstration Video](#) | [Final Technical Report](#) | [Final Presentation](#) | [Project Pitch](#)
 
