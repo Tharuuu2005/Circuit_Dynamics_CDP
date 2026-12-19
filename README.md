@@ -16,7 +16,6 @@ Each PC drives one **ANTSDR E200** and the pair form a full-duplex **BPSK FDD** 
 
 **Project Media & Documentation:** [Field Demonstration Video](#) | [Final Technical Report](#) | [Final Presentation](#) | [Project Pitch](#)
 
-> Replace the `#` links above with your Drive / `docs/` links.
 
 ---
 
